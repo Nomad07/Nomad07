@@ -33,12 +33,12 @@ My work focuses on:
 ## 💻 Languages
 
 <!-- LANGUAGES:START -->
-- **Solidity** 54.7%
-- **TypeScript** 34.3%
-- **HTML** 5.6%
-- **Python** 4.5%
-- **CSS** 0.7%
-- **Shell** 0.1%
+- **Solidity** 50.0%
+- **TypeScript** 37.2%
+- **HTML** 5.3%
+- **Python** 4.1%
+- **JavaScript** 2.0%
+- **CSS** 1.4%
 <!-- LANGUAGES:END -->
 
 ## 🚀 Projects
