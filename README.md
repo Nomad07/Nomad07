@@ -1,5 +1,4 @@
 
-
 <p align="center">
   <img src="banner.png" alt="Nomad Banner" width="100%">
 </p>
@@ -60,6 +59,17 @@ My work focuses on:
 
 [GitHub](https://github.com/Nomad07/nftdata-mcp) • [npm](https://www.npmjs.com/package/nftdata-mcp) • [Agent Skill](https://github.com/Nomad07/nftdata-mcp/blob/main/SKILL.md)
 
+### Odds Data
+
+**An open-source MCP server that gives AI models and agents structured access to public Polymarket prediction market data through 13 read-only tools.**
+
+- Market and event discovery, market details, historical probabilities and trending markets.
+- Outcome comparisons, order books, live prices, spreads, open interest, top holders and recent public trades.
+- Agent Skill for compatible AI coding agents.
+- No trading or wallet access.
+
+[GitHub](https://github.com/Nomad07/oddsdata-mcp) • [npm](https://www.npmjs.com/package/oddsdata-mcp) • [Agent Skill](https://github.com/Nomad07/oddsdata-mcp/blob/main/skills/odds-data/SKILL.md)
+
 ### Arc ERC-8004 Explorer
 
 **Discover and inspect ERC-8004 agents on Arc Mainnet and Testnet through a public explorer and read-only API.**
@@ -86,4 +96,3 @@ My work focuses on:
 ---
 
 Building open infrastructure for the next generation of AI-powered applications.
-
